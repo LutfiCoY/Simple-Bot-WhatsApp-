@@ -1,0 +1,9 @@
+{
+  "owner": "62123456789",
+  "mode": "self",
+  "ownerLID": "123456789", (LID Pengenal buat di grup)
+  "target": "62123456789", (nomor lu, ini buat rvo2 atau comand .wkwk)
+  "prefix": ".",
+  "senderDelay": 3000,
+  "SENDER_DELAY": 3000
+}
